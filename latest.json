@@ -1,11 +1,11 @@
 {
-  "version": "v0.1.10",
-  "notes": "版本 v0.1.10 发布",
-  "pub_date": "2026-12-19T03:28:23.880Z",
+  "version": "v0.1.11",
+  "notes": "版本 v0.1.11 发布",
+  "pub_date": "2026-12-21T03:58:53.637Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbkJNMVkxQlZ6Q0I5dXZTKzgxN1krWGFvdS9FcEMybTRlRXBVbnZyRVdRU3I5UjZuYXhyb0hKK2QwMUl2R1kybGtqY1JYSW5vVkR4RmM1MXF0STBxVk5BOFRXa3BvcEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjUwOTAzCWZpbGU6ZmlsZS1ub3Rlcy1tYW5hZ2VyXzAuMS4xMF94NjQtc2V0dXAubnNpcy56aXAKaWNQOW0vSStuQm9PU05KeTF3bzRPRENCczlGZ3o2RkIyRXkxTnZZQ2trTjQzdlYxeW4yMFV1bkEwalRteFpadzFzaGRNYURuQ1RPOG5kTjhKeE9oQlE9PQo=",
-      "url": "https://github.com/weic70902-dev/file-tools-releases/releases/download/v0.1.10/file-notes-manager_0.1.10_x64-setup.nsis.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbkJNMVkxQlZ6Q0JkV1FFa1NNazRSMDE3YWZjakF2Sm5veVNoaVpxZUtTbERuLy9tOWE3ZUlHYVQyVjdkWWtORXI1RzQ4cTFSQ0ZHeHFBRXJOQUVuQnJmY0xqTkVyMFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODI1NTMyCWZpbGU6ZmlsZS1ub3Rlcy1tYW5hZ2VyXzAuMS4xMV94NjQtc2V0dXAubnNpcy56aXAKQmd3RTlCVzZ5VlgrcVhmcFRNSmtEZ0FFQXhxUGlYSm1HeHlTS2crUlQrMkgzbjZUTXBQT083ZXc4cStTT0l0bmNrUitFYmxRd1dhc2c5ZnhPNkx6Q0E9PQo=",
+      "url": "https://github.com/weic70902-dev/file-tools-releases/releases/download/v0.1.11/file-notes-manager_0.1.11_x64-setup.nsis.zip"
     }
   }
 }
